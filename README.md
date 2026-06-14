@@ -1,41 +1,36 @@
-# Python-GUI-Calculator
+# Tkinter Calculator
 
-📌 Overview:
+A simple, lightweight GUI calculator built with Python's Tkinter library. It provides a clean button-based interface for performing basic arithmetic operations — addition, subtraction, multiplication, and division.
 
-This project is a simple yet functional Calculator application built using Python’s Tkinter library. It provides a graphical user interface (GUI) for performing basic arithmetic operations such as addition, subtraction, multiplication, and division. The main aim of this project is to demonstrate how Python’s Tkinter can be used to build desktop applications with ease.
+## Screenshot
 
-✨ Features:
+<img width="421" height="572" alt="Screenshot 2026-06-14 224713" src="https://github.com/user-attachments/assets/6fe48353-7e70-4dcb-8ffe-d10b6602e3f0" />
 
-1.User-friendly GUI with buttons for digits (0–9) and operators.
 
-2.Supports basic operations: addition (+), subtraction (−), multiplication (×), and division (÷).
+## Features
 
-3.Clear (C) button to reset calculations instantly.
+- Basic arithmetic operations: `+`, `-`, `*`, `/`
+- Clear (`C`) button to reset the input field
+- Error handling for invalid expressions
+- Minimal, dependency-free implementation using only the Python standard library
 
-4.Displays results in a real-time entry field.
+## Requirements
 
-5.Handles invalid inputs gracefully with simple error handling.
+- Python 3.x
+- Tkinter (bundled with standard Python installation)
 
-6.Compact design suitable for beginners to understand Tkinter layout management.
+## Usage
 
-🛠️ Technologies Used:
+```bash
+git clone https://github.com/AhadAhmad0/<repo-name>.git
+cd <repo-name>
+python Calculator.py
+```
 
-1.Python 3.x
+## How It Works
 
-2.Tkinter (Python’s standard GUI library)
+Number and operator buttons append values to the input field. Pressing `=` evaluates the expression and displays the result, while `C` clears the field. Invalid inputs show `"Error"`.
 
-🎯 Purpose:
+## Author
 
-1.This project is ideal for:
-
-2.Beginners who want to learn Tkinter GUI programming.
-
-3.Students working on Python projects.
-
-4.Anyone looking for a lightweight desktop calculator built with Python.
-
-🤝 Contribution:
-
-Contributions are welcome! Feel free to fork the repository, enhance the design, or add new features such as scientific functions, themes, or keyboard support.
-
-I have also added the icon image of the calculator.
+**Ahad Ahmad** — [@AhadAhmad0](https://github.com/AhadAhmad0)
