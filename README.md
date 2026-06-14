@@ -22,8 +22,8 @@ A simple, lightweight GUI calculator built with Python's Tkinter library. It pro
 ## Usage
 
 ```bash
-git clone https://github.com/AhadAhmad0/<repo-name>.git
-cd <repo-name>
+git clone https://github.com/AhadAhmad0/Python-GUI-Calculator.git
+cd Python-GUI-Calculator
 python Calculator.py
 ```
 
